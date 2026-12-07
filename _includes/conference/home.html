@@ -74,6 +74,9 @@
     <div class="cv-logos">
       <a href="https://www.eg.org/"><img src="/assets/img/branding_eg.png" alt="Eurographics"></a>
       <a href="http://eguk.bangor.ac.uk/"><img src="/assets/img/branding_eguk.gif" alt="Eurographics UK Chapter"></a>
+      {% for sponsor in site.data[include.year].sponsors %}{% if sponsor.home and sponsor.logo %}
+      <a href="{{ sponsor.url }}"><img src="/assets/img/{{ sponsor.logo }}" alt="{{ sponsor.name }}"></a>
+      {% endif %}{% endfor %}
     </div>
   </div>
 </section>

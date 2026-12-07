@@ -8,7 +8,7 @@ title: Sponsors
 
 {% for sponsor in site.data[page.year].sponsors %}
 <div class="cv-sponsor">
-  <a href="{{ sponsor.url }}"><img src="{{ site.baseurl }}/assets/img/{{ sponsor.logo }}" alt="{{ sponsor.name }}"></a>
+  {% if sponsor.logo %}<a class="cv-sponsor__logo" href="{{ sponsor.url }}"><img src="{{ site.baseurl }}/assets/img/{{ sponsor.logo }}" alt="{{ sponsor.name }}"></a>{% else %}<span></span>{% endif %}
   <p><b><a href="{{ sponsor.url }}">{{ sponsor.name }}</a></b><br>{{ sponsor.intro }}</p>
 </div>
 {% else %}

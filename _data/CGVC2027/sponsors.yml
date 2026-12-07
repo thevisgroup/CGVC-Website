@@ -1,4 +1,17 @@
+# logo: path under assets/img/. home: true also shows the logo in "Supported by" on the main page.
 - name: Eurographics // European Association for Computer Graphics
   url: https://www.eg.org/
   logo: branding_eg.png
   intro: Eurographics is the only truly Europe-wide professional Computer Graphics association.
+
+- name: Collaborative Computational Project in Tomographic Imaging (CCPi)
+  url: https://www.ccpi.ac.uk/
+  logo: CGVC2027/ccpi-logo.svg
+  intro: CCPi brings together the UK tomographic imaging community and develops open-source software for it, including the Core Imaging Library.
+  home: true
+
+- name: Prof Rabin Ezra Scholarship Trust
+  url: https://www.rabinezrascholarship.org.uk/home
+  logo: CGVC2027/rabin-ezra-wordmark.svg
+  intro: Sponsors the prizes for the Best Student Practice Paper and the Best Student Theory Paper at CGVC 2027.
+  home: true
