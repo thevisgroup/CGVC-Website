@@ -1,0 +1,34 @@
+{%- assign info = site.data[include.year].general_information -%}
+<section class="cv-hero" aria-labelledby="cv-hero-title">
+  <div class="cv-wrap cv-hero__inner">
+    <h1 class="cv-hero__title" id="cv-hero-title">{{ include.year | replace: "CGVC", "CGVC " }}</h1>
+    <p class="cv-hero__lead">The {{ info.conference_number }} Computer Graphics &amp; Visual Computing Conference</p>
+
+    <dl class="cv-facts">
+      <div>
+        <dt>When</dt>
+        <dd>{{ info.dates_long }}</dd>
+      </div>
+      <div>
+        <dt>Where</dt>
+        <dd>{{ info.host_name }}{% if info.host_city %}, {{ info.host_city }}{% endif %}{% if info.host_country %}, {{ info.host_country }}{% endif %}</dd>
+      </div>
+      <div>
+        <dt>Papers</dt>
+        <dd>{% if info.submission_started == true %}{% if info.submission_closed == true %}Submission closed{% else %}<a href="{{ info.submission_link }}">Submission open</a>{% endif %}{% else %}{{ info.submission_link_text }}{% endif %}{% assign paper_deadline = site.data[include.year].important_dates | where: "title", "Paper submission deadline" | first %}{% if paper_deadline and info.submission_closed != true %}{% unless paper_deadline.date contains "announced" %}<br><span class="cv-facts__note">Deadline: {% if paper_deadline.extend %}{{ paper_deadline.extend }}{% else %}{{ paper_deadline.date }}{% endif %}</span>{% endunless %}{% endif %}</dd>
+      </div>
+      <div>
+        <dt>Registration</dt>
+        <dd>{% if info.registration_started == true %}<a href="/{{ include.year }}/registration">Registration open</a>{% else %}Opens later in the year{% endif %}</dd>
+      </div>
+    </dl>
+
+    <div class="cv-actions">
+      <a class="cv-btn" href="/{{ include.year }}/cfp">Read the call for papers</a>
+      <a class="cv-btn cv-btn--quiet" href="/{{ include.year }}/dates">Important dates</a>
+    </div>
+  </div>
+  <div class="cv-hero__art">
+    {% include conference/raster.svg %}
+  </div>
+</section>

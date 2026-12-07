@@ -1,9 +1,7 @@
 ---
-layout: default
+layout: conference
 year: CGVCYYYY
-title: Keynote
+title: Keynote speakers
 ---
 
-<h1> {{page.title}} </h1>
-
-Keynote details are not yet available.
+Keynote speakers for {{ page.year | replace: "CGVC","CGVC " }} will be announced here.

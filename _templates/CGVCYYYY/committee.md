@@ -1,40 +1,26 @@
 ---
-layout: default
+layout: conference
 year: CGVCYYYY
 title: Committee
 ---
 
-### Steering Committee
+{% assign info = site.data[page.year].general_information %}
 
-<ul>
-    {% for member in site.data[page.year].steering_committee %}
-    <li class="committee-list">
-        <span class="committee name">{{ member.name }}</span>
-        {% if member.role %}<span class="committee role">, {{ member.role }}</span>{% endif %}
-        {% if member.affiliation %}<br><span class="committee affiliation">{{ member.affiliation }}</span>{% endif %}
-    </li>
-    {% endfor %}
-</ul>
+## Conference chair
 
-### Organizing Committee
+{% include conference/people.html people=info.committee.conference_chair %}
 
-<ul>
-    {% for member in site.data[page.year].organizing_committee %}
-    <li class="committee-list">
-        <span class="committee name">{{ member.name }}</span>
-        {% if member.role %}<span class="committee role">, {{ member.role }}</span>{% endif %}
-        {% if member.affiliation %}<br><span class="committee affiliation">{{ member.affiliation }}</span>{% endif %}
-    </li>
-    {% endfor %}
-</ul>
+## Organising committee
 
-### Programme Committee
+{% assign organizing_committee = site.data[page.year].organizing_committee %}
+{% include conference/people.html people=organizing_committee %}
 
-<ul>
-    {% for member in site.data[page.year].programme_committee %}
-    <li class="committee-list">
-        <span class="committee name">{{ member.name }}</span>
-        {% if member.affiliation %}<span class="committee affiliation">, {{ member.affiliation }}</span>{% endif %}
-    </li>
-    {% endfor %}
-</ul>
+## Programme committee
+
+{% assign programme_committee = site.data[page.year].programme_committee %}
+{% include conference/people.html people=programme_committee empty="The programme committee will be announced soon." %}
+
+## Steering committee
+
+{% assign steering_committee = site.data[page.year].steering_committee %}
+{% include conference/people.html people=steering_committee %}

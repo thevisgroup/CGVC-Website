@@ -1,0 +1,20 @@
+{%- assign info = site.data[include.year].general_information -%}
+{%- assign year_label = include.year | replace: "CGVC", "CGVC " -%}
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{% if page.hero and page.url == "/" %}{{ year_label }} | Computer Graphics &amp; Visual Computing{% elsif page.title %}{{ page.title }} | {{ year_label }}{% else %}{{ year_label }} | Computer Graphics &amp; Visual Computing{% endif %}</title>
+  <meta name="description" content="{% if info %}{{ year_label }}, the {{ info.conference_number }} Computer Graphics &amp; Visual Computing conference, {{ info.dates_text }}, {{ info.host_name }}{% if info.host_city %}, {{ info.host_city }}{% endif %}.{% else %}{{ site.description | strip_newlines }}{% endif %}">
+  <link rel="canonical" href="{{ page.url | replace:'index.html','' | prepend: site.baseurl | prepend: site.url }}">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..800&family=Source+Serif+4:ital,opsz,wght@0,8..60,400..700;1,8..60,400..700&display=swap">
+  <link rel="stylesheet" href="{{ '/assets/css/conference.css' | prepend: site.baseurl }}">
+
+  <link rel="icon" type="image/png" sizes="32x32" href="{{ '/assets/img/favicon/favicon-32x32.png' | prepend: site.baseurl }}">
+  <link rel="icon" type="image/png" sizes="16x16" href="{{ '/assets/img/favicon/favicon-16x16.png' | prepend: site.baseurl }}">
+  <link rel="apple-touch-icon" sizes="180x180" href="{{ '/assets/img/favicon/apple-icon-180x180.png' | prepend: site.baseurl }}">
+  <link rel="manifest" href="{{ '/assets/img/favicon/manifest.json' | prepend: site.baseurl }}">
+  <meta name="theme-color" content="#17212b">
+</head>

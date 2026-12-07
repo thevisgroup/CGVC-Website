@@ -1,0 +1,39 @@
+{%- assign info = site.data[include.year].general_information -%}
+<footer class="cv-foot" id="contact">
+  <div class="cv-wrap cv-foot__grid">
+    <div class="cv-foot__about">
+      <img src="/assets/img/CGVC logo/footer.svg" alt="CGVC" width="96" height="96">
+      <p>Computer Graphics &amp; Visual Computing is the annual conference of the Eurographics UK Chapter, held since 1983.</p>
+    </div>
+    <div>
+      <h2 class="cv-foot__heading">Contact</h2>
+      {% if info.contact_email %}
+      <p>Questions about {{ include.year | replace: "CGVC", "CGVC " }}: <a href="mailto:{{ info.contact_email }}">{{ info.contact_email }}</a></p>
+      {% endif %}
+      {% for chair in info.committee.conference_chair %}{% if chair.email %}
+      <p>{{ chair.role }}: <a href="mailto:{{ chair.email }}">{{ chair.name }}</a></p>
+      {% endif %}{% endfor %}
+    </div>
+    <div>
+      <h2 class="cv-foot__heading">{{ include.year | replace: "CGVC", "CGVC " }}</h2>
+      <ul>
+        <li><a href="/{{ include.year }}/dates">Important dates</a></li>
+        <li><a href="/{{ include.year }}/cfp">Call for papers</a></li>
+        <li><a href="/{{ include.year }}/registration">Registration</a></li>
+        <li><a href="/{{ include.year }}/venue">Venue and travel</a></li>
+      </ul>
+    </div>
+    <div>
+      <h2 class="cv-foot__heading">The series</h2>
+      <ul>
+        <li><a href="/about">About CGVC</a></li>
+        <li><a href="/past">Past conferences</a></li>
+        <li><a href="https://www.eg.org/">Eurographics</a></li>
+        <li><a href="http://eguk.bangor.ac.uk/">Eurographics UK Chapter</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="cv-wrap cv-foot__base">
+    <p>&copy; Computer Graphics &amp; Visual Computing. Maintained by University of Nottingham.</p>
+  </div>
+</footer>

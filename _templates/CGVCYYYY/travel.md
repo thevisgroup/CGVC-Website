@@ -1,7 +1,7 @@
 ---
-layout: default
+layout: conference
 year: CGVCYYYY
 title: Travel
 ---
 
-Travel details are not yet available.
+TODO: how to reach the venue by train, bus, air and car.

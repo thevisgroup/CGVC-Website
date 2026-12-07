@@ -1,0 +1,20 @@
+{%- comment -%}
+  Timeline of _data/<year>/important_dates.yml.
+  Each item: title, date, optional description, optional extend (new date), optional highlight.
+{%- endcomment -%}
+{%- assign dates = site.data[include.year].important_dates -%}
+{% if dates and dates.size > 0 %}
+<ol class="cv-dates">
+  {% for item in dates %}
+  <li class="cv-dates__item{% if item.highlight %} is-highlight{% endif %}{% if item.date contains 'announced' %} is-tba{% endif %}">
+    <span class="cv-dates__title">{{ item.title }}</span>
+    <span class="cv-dates__date">
+      {% if item.extend %}<s>{{ item.date }}</s> <strong>{{ item.extend }}</strong> <em>(extended)</em>{% else %}{{ item.date }}{% endif %}
+    </span>
+    {% if item.description and item.description != "" %}<span class="cv-dates__note">{{ item.description }}</span>{% endif %}
+  </li>
+  {% endfor %}
+</ol>
+{% else %}
+<p>Dates will be announced soon.</p>
+{% endif %}

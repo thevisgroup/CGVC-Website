@@ -1,0 +1,58 @@
+{%- assign info = site.data[include.year].general_information -%}
+{%- assign nav = site.data.navigation -%}
+{%- capture year_home %}/{{ include.year }}/{% endcapture -%}
+<header class="cv-bar">
+  <div class="cv-wrap cv-bar__inner">
+    <a class="cv-brand" href="{{ year_home }}" aria-label="{{ include.year | replace: 'CGVC', 'CGVC ' }} home">
+      <img src="/assets/img/CGVC logo/navbar.svg" alt="" width="132" height="40">
+      <span class="cv-brand__year">{{ include.year | remove: "CGVC" }}</span>
+    </a>
+
+    <button class="cv-bar__toggle" type="button" aria-expanded="false" aria-controls="cv-menu">Menu</button>
+
+    <nav class="cv-menu" id="cv-menu" aria-label="Main">
+      <ul class="cv-menu__list">
+        {% assign groups = "authors,attendees" | split: "," %}{% comment %}"For sponsors" stays in the side navigation only.{% endcomment %}
+        {% for key in groups %}
+        {% case key %}
+        {% when "authors" %}{% assign group_label = "For authors" %}
+        {% when "attendees" %}{% assign group_label = "For attendees" %}
+        {% endcase %}
+        <li>
+          <details class="cv-drop">
+            <summary>{{ group_label }}</summary>
+            <ul class="cv-drop__panel">
+              {% for item in nav[key] %}
+              {% unless item.divider %}
+              {% capture item_path %}/{{ include.year }}/{{ item.path }}.html{% endcapture %}
+              {% assign nav_page = site.pages | where: "url", item_path | first %}
+              {% unless item.optional and nav_page == nil %}
+              <li><a href="/{{ include.year }}/{{ item.path }}"{% if page.url == item_path %} aria-current="page"{% endif %}>{{ item.label }}</a></li>
+              {% endunless %}
+              {% endunless %}
+              {% endfor %}
+            </ul>
+          </details>
+        </li>
+        {% endfor %}
+        <li>
+          <details class="cv-drop">
+            <summary>About</summary>
+            <ul class="cv-drop__panel">
+              <li><a href="/about"{% if page.url == "/about/" %} aria-current="page"{% endif %}>About CGVC</a></li>
+              <li><a href="/{{ include.year }}/committee">Committee</a></li>
+              <li><a href="/past"{% if page.url == "/past/" %} aria-current="page"{% endif %}>Past conferences</a></li>
+              <li><a href="#contact">Contact</a></li>
+            </ul>
+          </details>
+        </li>
+      </ul>
+
+      {% if info.registration_started == true %}
+      <a class="cv-btn cv-btn--small" href="{% if info.registration_link != '' and info.registration_link %}{{ info.registration_link }}{% else %}/{{ include.year }}/registration{% endif %}">Register</a>
+      {% elsif info.submission_started == true and info.submission_closed != true %}
+      <a class="cv-btn cv-btn--small" href="{{ info.submission_link }}">Submit a paper</a>
+      {% endif %}
+    </nav>
+  </div>
+</header>

@@ -1,0 +1,79 @@
+{%- assign info = site.data[include.year].general_information -%}
+{%- assign year_label = include.year | replace: "CGVC", "CGVC " -%}
+
+<section class="cv-section" aria-labelledby="sec-about">
+  <div class="cv-wrap cv-section__grid">
+    <h2 class="cv-section__title" id="sec-about">About the conference</h2>
+    <div class="cv-prose">
+      <p>{{ year_label }} is the {{ info.conference_number }} Computer Graphics &amp; Visual Computing conference, organised by the Eurographics UK Chapter. For two days, researchers and practitioners in computer graphics, visualisation, computer vision and related fields meet to present new work, discuss it and plan what comes next.</p>
+      <p>We welcome full papers, short papers and posters. Accepted papers are published in the Eurographics Digital Library after expert peer review.</p>
+      {% if include.series_intro %}{{ include.series_intro }}{% endif %}
+    </div>
+  </div>
+</section>
+
+<section class="cv-section" aria-labelledby="sec-dates">
+  <div class="cv-wrap cv-section__grid">
+    <h2 class="cv-section__title" id="sec-dates">Important dates</h2>
+    <div>
+      {% include conference/dates.html year=include.year %}
+      {% include conference/submit-button.html year=include.year %}
+    </div>
+  </div>
+</section>
+
+<section class="cv-section cv-section--host" aria-labelledby="sec-host">
+  <div class="cv-wrap cv-section__grid">
+    <h2 class="cv-section__title" id="sec-host">Hosted by {{ info.host_name }}</h2>
+    <div class="cv-host">
+      {% if info.logo and info.logo != "" %}
+      <figure class="cv-host__card">
+        <svg class="cv-host__stars" viewBox="0 0 120 120" aria-hidden="true" focusable="false">
+          <defs><path id="cv-star" d="M0-10C0-2 2 0 10 0 2 0 0 2 0 10 0 2-2 0-10 0-2 0 0-2 0-10Z"/></defs>
+          <use href="#cv-star" x="96" y="24"/>
+          <use href="#cv-star" x="66" y="52"/>
+          <use href="#cv-star" x="104" y="84"/>
+        </svg>
+        <img class="cv-host__logo" src="/assets/img/{{ include.year }}/{{ info.logo }}" alt="{{ info.host_name }}" width="290" height="78">
+        <figcaption class="cv-host__meta">
+          <span class="cv-host__label">Host institution</span>
+          <span class="cv-host__place">{{ info.host_city }}{% if info.host_country %}, {{ info.host_country }}{% endif %}</span>
+        </figcaption>
+      </figure>
+      {% endif %}
+      <div class="cv-prose">
+        {% if include.host_text %}{{ include.host_text }}{% else %}<p>{{ info.host_intro }}</p>{% endif %}
+        <ul class="cv-links">
+          <li><a href="/{{ include.year }}/venue">Venue</a></li>
+          <li><a href="/{{ include.year }}/travel">Getting there</a></li>
+          <li><a href="/{{ include.year }}/accomodation">Where to stay</a></li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="cv-section" aria-labelledby="sec-chairs">
+  <div class="cv-wrap cv-section__grid">
+    <h2 class="cv-section__title" id="sec-chairs">Organisers</h2>
+    <div>
+      {% assign conf_chairs = info.committee.conference_chair %}
+      {% assign prog_chairs = info.committee.programme_chair %}
+      <h3 class="cv-subhead">Conference chair{% if conf_chairs.size > 1 %}s{% endif %}</h3>
+      {% include conference/people.html people=conf_chairs show_role=false %}
+      <h3 class="cv-subhead">Programme chair{% if prog_chairs.size > 1 %}s{% endif %}</h3>
+      {% include conference/people.html people=prog_chairs show_role=false %}
+      <p><a href="/{{ include.year }}/committee">See the full committee</a></p>
+    </div>
+  </div>
+</section>
+
+<section class="cv-section" aria-labelledby="sec-support">
+  <div class="cv-wrap cv-section__grid">
+    <h2 class="cv-section__title" id="sec-support">Supported by</h2>
+    <div class="cv-logos">
+      <a href="https://www.eg.org/"><img src="/assets/img/branding_eg.png" alt="Eurographics"></a>
+      <a href="http://eguk.bangor.ac.uk/"><img src="/assets/img/branding_eguk.gif" alt="Eurographics UK Chapter"></a>
+    </div>
+  </div>
+</section>

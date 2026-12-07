@@ -1,0 +1,16 @@
+{%- assign nav = site.data.navigation -%}
+{%- assign crumb_group = nil -%}
+{%- assign groups = "authors,attendees,sponsors" | split: "," -%}
+{%- for key in groups -%}
+  {%- for item in nav[key] -%}
+    {%- capture item_path %}/{{ include.year }}/{{ item.path }}.html{% endcapture -%}
+    {%- if page.url == item_path -%}{%- assign crumb_group = key -%}{%- endif -%}
+  {%- endfor -%}
+{%- endfor -%}
+<nav class="cv-crumb" aria-label="Breadcrumb">
+  <a href="/{{ include.year }}/">{{ include.year | replace: "CGVC", "CGVC " }}</a>
+  {% if crumb_group == "authors" %}<span>For authors</span>
+  {% elsif crumb_group == "attendees" %}<span>For attendees</span>
+  {% elsif crumb_group == "sponsors" %}<span>For sponsors</span>
+  {% else %}<span>About</span>{% endif %}
+</nav>

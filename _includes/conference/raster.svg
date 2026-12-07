@@ -1,0 +1,514 @@
+<svg class="cv-raster" viewBox="0 0 48 18" preserveAspectRatio="xMaxYMax meet" aria-hidden="true" focusable="false">
+<defs><pattern id="cv-px" width="1" height="1" patternUnits="userSpaceOnUse"><path d="M1 0H0V1" fill="none" stroke="currentColor" stroke-width="0.03"/></pattern></defs>
+<rect class="cv-raster__grid" width="48" height="18" fill="url(#cv-px)"/>
+<g class="cv-raster__cells">
+<g style="--i:0">
+<rect class="t" x="0.04" y="17.04" width=".92" height=".92"/>
+</g>
+<g style="--i:1">
+<rect class="t" x="1.04" y="17.04" width=".92" height=".92"/>
+</g>
+<g style="--i:2">
+<rect x="2.04" y="17.04" width=".92" height=".92"/>
+<rect class="t" x="2.04" y="16.04" width=".92" height=".92"/>
+</g>
+<g style="--i:3">
+<rect x="3.04" y="17.04" width=".92" height=".92"/>
+<rect class="t" x="3.04" y="16.04" width=".92" height=".92"/>
+</g>
+<g style="--i:4">
+<rect x="4.04" y="17.04" width=".92" height=".92"/>
+<rect class="t" x="4.04" y="16.04" width=".92" height=".92"/>
+</g>
+<g style="--i:5">
+<rect x="5.04" y="17.04" width=".92" height=".92"/>
+<rect x="5.04" y="16.04" width=".92" height=".92"/>
+<rect class="t" x="5.04" y="15.04" width=".92" height=".92"/>
+</g>
+<g style="--i:6">
+<rect x="6.04" y="17.04" width=".92" height=".92"/>
+<rect x="6.04" y="16.04" width=".92" height=".92"/>
+<rect class="t" x="6.04" y="15.04" width=".92" height=".92"/>
+</g>
+<g style="--i:7">
+<rect x="7.04" y="17.04" width=".92" height=".92"/>
+<rect x="7.04" y="16.04" width=".92" height=".92"/>
+<rect class="t" x="7.04" y="15.04" width=".92" height=".92"/>
+</g>
+<g style="--i:8">
+<rect x="8.04" y="17.04" width=".92" height=".92"/>
+<rect x="8.04" y="16.04" width=".92" height=".92"/>
+<rect x="8.04" y="15.04" width=".92" height=".92"/>
+<rect class="t" x="8.04" y="14.04" width=".92" height=".92"/>
+</g>
+<g style="--i:9">
+<rect x="9.04" y="17.04" width=".92" height=".92"/>
+<rect x="9.04" y="16.04" width=".92" height=".92"/>
+<rect x="9.04" y="15.04" width=".92" height=".92"/>
+<rect class="t" x="9.04" y="14.04" width=".92" height=".92"/>
+</g>
+<g style="--i:10">
+<rect x="10.04" y="17.04" width=".92" height=".92"/>
+<rect x="10.04" y="16.04" width=".92" height=".92"/>
+<rect x="10.04" y="15.04" width=".92" height=".92"/>
+<rect class="t" x="10.04" y="14.04" width=".92" height=".92"/>
+</g>
+<g style="--i:11">
+<rect x="11.04" y="17.04" width=".92" height=".92"/>
+<rect x="11.04" y="16.04" width=".92" height=".92"/>
+<rect x="11.04" y="15.04" width=".92" height=".92"/>
+<rect class="t" x="11.04" y="14.04" width=".92" height=".92"/>
+</g>
+<g style="--i:12">
+<rect x="12.04" y="17.04" width=".92" height=".92"/>
+<rect x="12.04" y="16.04" width=".92" height=".92"/>
+<rect x="12.04" y="15.04" width=".92" height=".92"/>
+<rect x="12.04" y="14.04" width=".92" height=".92"/>
+<rect class="t" x="12.04" y="13.04" width=".92" height=".92"/>
+</g>
+<g style="--i:13">
+<rect x="13.04" y="17.04" width=".92" height=".92"/>
+<rect x="13.04" y="16.04" width=".92" height=".92"/>
+<rect x="13.04" y="15.04" width=".92" height=".92"/>
+<rect x="13.04" y="14.04" width=".92" height=".92"/>
+<rect class="t" x="13.04" y="13.04" width=".92" height=".92"/>
+</g>
+<g style="--i:14">
+<rect x="14.04" y="17.04" width=".92" height=".92"/>
+<rect x="14.04" y="16.04" width=".92" height=".92"/>
+<rect x="14.04" y="15.04" width=".92" height=".92"/>
+<rect x="14.04" y="14.04" width=".92" height=".92"/>
+<rect class="t" x="14.04" y="13.04" width=".92" height=".92"/>
+</g>
+<g style="--i:15">
+<rect x="15.04" y="17.04" width=".92" height=".92"/>
+<rect x="15.04" y="16.04" width=".92" height=".92"/>
+<rect x="15.04" y="15.04" width=".92" height=".92"/>
+<rect x="15.04" y="14.04" width=".92" height=".92"/>
+<rect x="15.04" y="13.04" width=".92" height=".92"/>
+<rect class="t" x="15.04" y="12.04" width=".92" height=".92"/>
+</g>
+<g style="--i:16">
+<rect x="16.04" y="17.04" width=".92" height=".92"/>
+<rect x="16.04" y="16.04" width=".92" height=".92"/>
+<rect x="16.04" y="15.04" width=".92" height=".92"/>
+<rect x="16.04" y="14.04" width=".92" height=".92"/>
+<rect x="16.04" y="13.04" width=".92" height=".92"/>
+<rect class="t" x="16.04" y="12.04" width=".92" height=".92"/>
+</g>
+<g style="--i:17">
+<rect x="17.04" y="17.04" width=".92" height=".92"/>
+<rect x="17.04" y="16.04" width=".92" height=".92"/>
+<rect x="17.04" y="15.04" width=".92" height=".92"/>
+<rect x="17.04" y="14.04" width=".92" height=".92"/>
+<rect x="17.04" y="13.04" width=".92" height=".92"/>
+<rect class="t" x="17.04" y="12.04" width=".92" height=".92"/>
+</g>
+<g style="--i:18">
+<rect x="18.04" y="17.04" width=".92" height=".92"/>
+<rect x="18.04" y="16.04" width=".92" height=".92"/>
+<rect x="18.04" y="15.04" width=".92" height=".92"/>
+<rect x="18.04" y="14.04" width=".92" height=".92"/>
+<rect x="18.04" y="13.04" width=".92" height=".92"/>
+<rect x="18.04" y="12.04" width=".92" height=".92"/>
+<rect class="t" x="18.04" y="11.04" width=".92" height=".92"/>
+</g>
+<g style="--i:19">
+<rect x="19.04" y="17.04" width=".92" height=".92"/>
+<rect x="19.04" y="16.04" width=".92" height=".92"/>
+<rect x="19.04" y="15.04" width=".92" height=".92"/>
+<rect x="19.04" y="14.04" width=".92" height=".92"/>
+<rect x="19.04" y="13.04" width=".92" height=".92"/>
+<rect x="19.04" y="12.04" width=".92" height=".92"/>
+<rect class="t" x="19.04" y="11.04" width=".92" height=".92"/>
+</g>
+<g style="--i:20">
+<rect x="20.04" y="17.04" width=".92" height=".92"/>
+<rect x="20.04" y="16.04" width=".92" height=".92"/>
+<rect x="20.04" y="15.04" width=".92" height=".92"/>
+<rect x="20.04" y="14.04" width=".92" height=".92"/>
+<rect x="20.04" y="13.04" width=".92" height=".92"/>
+<rect x="20.04" y="12.04" width=".92" height=".92"/>
+<rect class="t" x="20.04" y="11.04" width=".92" height=".92"/>
+</g>
+<g style="--i:21">
+<rect x="21.04" y="17.04" width=".92" height=".92"/>
+<rect x="21.04" y="16.04" width=".92" height=".92"/>
+<rect x="21.04" y="15.04" width=".92" height=".92"/>
+<rect x="21.04" y="14.04" width=".92" height=".92"/>
+<rect x="21.04" y="13.04" width=".92" height=".92"/>
+<rect x="21.04" y="12.04" width=".92" height=".92"/>
+<rect x="21.04" y="11.04" width=".92" height=".92"/>
+<rect class="t" x="21.04" y="10.04" width=".92" height=".92"/>
+</g>
+<g style="--i:22">
+<rect x="22.04" y="17.04" width=".92" height=".92"/>
+<rect x="22.04" y="16.04" width=".92" height=".92"/>
+<rect x="22.04" y="15.04" width=".92" height=".92"/>
+<rect x="22.04" y="14.04" width=".92" height=".92"/>
+<rect x="22.04" y="13.04" width=".92" height=".92"/>
+<rect x="22.04" y="12.04" width=".92" height=".92"/>
+<rect x="22.04" y="11.04" width=".92" height=".92"/>
+<rect class="t" x="22.04" y="10.04" width=".92" height=".92"/>
+</g>
+<g style="--i:23">
+<rect x="23.04" y="17.04" width=".92" height=".92"/>
+<rect x="23.04" y="16.04" width=".92" height=".92"/>
+<rect x="23.04" y="15.04" width=".92" height=".92"/>
+<rect x="23.04" y="14.04" width=".92" height=".92"/>
+<rect x="23.04" y="13.04" width=".92" height=".92"/>
+<rect x="23.04" y="12.04" width=".92" height=".92"/>
+<rect x="23.04" y="11.04" width=".92" height=".92"/>
+<rect class="t" x="23.04" y="10.04" width=".92" height=".92"/>
+</g>
+<g style="--i:24">
+<rect x="24.04" y="17.04" width=".92" height=".92"/>
+<rect x="24.04" y="16.04" width=".92" height=".92"/>
+<rect x="24.04" y="15.04" width=".92" height=".92"/>
+<rect x="24.04" y="14.04" width=".92" height=".92"/>
+<rect x="24.04" y="13.04" width=".92" height=".92"/>
+<rect x="24.04" y="12.04" width=".92" height=".92"/>
+<rect x="24.04" y="11.04" width=".92" height=".92"/>
+<rect x="24.04" y="10.04" width=".92" height=".92"/>
+<rect class="t" x="24.04" y="9.04" width=".92" height=".92"/>
+</g>
+<g style="--i:25">
+<rect x="25.04" y="17.04" width=".92" height=".92"/>
+<rect x="25.04" y="16.04" width=".92" height=".92"/>
+<rect x="25.04" y="15.04" width=".92" height=".92"/>
+<rect x="25.04" y="14.04" width=".92" height=".92"/>
+<rect x="25.04" y="13.04" width=".92" height=".92"/>
+<rect x="25.04" y="12.04" width=".92" height=".92"/>
+<rect x="25.04" y="11.04" width=".92" height=".92"/>
+<rect x="25.04" y="10.04" width=".92" height=".92"/>
+<rect class="t" x="25.04" y="9.04" width=".92" height=".92"/>
+</g>
+<g style="--i:26">
+<rect x="26.04" y="17.04" width=".92" height=".92"/>
+<rect x="26.04" y="16.04" width=".92" height=".92"/>
+<rect x="26.04" y="15.04" width=".92" height=".92"/>
+<rect x="26.04" y="14.04" width=".92" height=".92"/>
+<rect x="26.04" y="13.04" width=".92" height=".92"/>
+<rect x="26.04" y="12.04" width=".92" height=".92"/>
+<rect x="26.04" y="11.04" width=".92" height=".92"/>
+<rect x="26.04" y="10.04" width=".92" height=".92"/>
+<rect class="t" x="26.04" y="9.04" width=".92" height=".92"/>
+</g>
+<g style="--i:27">
+<rect x="27.04" y="17.04" width=".92" height=".92"/>
+<rect x="27.04" y="16.04" width=".92" height=".92"/>
+<rect x="27.04" y="15.04" width=".92" height=".92"/>
+<rect x="27.04" y="14.04" width=".92" height=".92"/>
+<rect x="27.04" y="13.04" width=".92" height=".92"/>
+<rect x="27.04" y="12.04" width=".92" height=".92"/>
+<rect x="27.04" y="11.04" width=".92" height=".92"/>
+<rect x="27.04" y="10.04" width=".92" height=".92"/>
+<rect x="27.04" y="9.04" width=".92" height=".92"/>
+<rect class="t" x="27.04" y="8.04" width=".92" height=".92"/>
+</g>
+<g style="--i:28">
+<rect x="28.04" y="17.04" width=".92" height=".92"/>
+<rect x="28.04" y="16.04" width=".92" height=".92"/>
+<rect x="28.04" y="15.04" width=".92" height=".92"/>
+<rect x="28.04" y="14.04" width=".92" height=".92"/>
+<rect x="28.04" y="13.04" width=".92" height=".92"/>
+<rect x="28.04" y="12.04" width=".92" height=".92"/>
+<rect x="28.04" y="11.04" width=".92" height=".92"/>
+<rect x="28.04" y="10.04" width=".92" height=".92"/>
+<rect x="28.04" y="9.04" width=".92" height=".92"/>
+<rect class="t" x="28.04" y="8.04" width=".92" height=".92"/>
+</g>
+<g style="--i:29">
+<rect x="29.04" y="17.04" width=".92" height=".92"/>
+<rect x="29.04" y="16.04" width=".92" height=".92"/>
+<rect x="29.04" y="15.04" width=".92" height=".92"/>
+<rect x="29.04" y="14.04" width=".92" height=".92"/>
+<rect x="29.04" y="13.04" width=".92" height=".92"/>
+<rect x="29.04" y="12.04" width=".92" height=".92"/>
+<rect x="29.04" y="11.04" width=".92" height=".92"/>
+<rect x="29.04" y="10.04" width=".92" height=".92"/>
+<rect x="29.04" y="9.04" width=".92" height=".92"/>
+<rect class="t" x="29.04" y="8.04" width=".92" height=".92"/>
+</g>
+<g style="--i:30">
+<rect x="30.04" y="17.04" width=".92" height=".92"/>
+<rect x="30.04" y="16.04" width=".92" height=".92"/>
+<rect x="30.04" y="15.04" width=".92" height=".92"/>
+<rect x="30.04" y="14.04" width=".92" height=".92"/>
+<rect x="30.04" y="13.04" width=".92" height=".92"/>
+<rect x="30.04" y="12.04" width=".92" height=".92"/>
+<rect x="30.04" y="11.04" width=".92" height=".92"/>
+<rect x="30.04" y="10.04" width=".92" height=".92"/>
+<rect x="30.04" y="9.04" width=".92" height=".92"/>
+<rect x="30.04" y="8.04" width=".92" height=".92"/>
+<rect class="t" x="30.04" y="7.04" width=".92" height=".92"/>
+</g>
+<g style="--i:31">
+<rect x="31.04" y="17.04" width=".92" height=".92"/>
+<rect x="31.04" y="16.04" width=".92" height=".92"/>
+<rect x="31.04" y="15.04" width=".92" height=".92"/>
+<rect x="31.04" y="14.04" width=".92" height=".92"/>
+<rect x="31.04" y="13.04" width=".92" height=".92"/>
+<rect x="31.04" y="12.04" width=".92" height=".92"/>
+<rect x="31.04" y="11.04" width=".92" height=".92"/>
+<rect x="31.04" y="10.04" width=".92" height=".92"/>
+<rect x="31.04" y="9.04" width=".92" height=".92"/>
+<rect x="31.04" y="8.04" width=".92" height=".92"/>
+<rect class="t" x="31.04" y="7.04" width=".92" height=".92"/>
+</g>
+<g style="--i:32">
+<rect x="32.04" y="17.04" width=".92" height=".92"/>
+<rect x="32.04" y="16.04" width=".92" height=".92"/>
+<rect x="32.04" y="15.04" width=".92" height=".92"/>
+<rect x="32.04" y="14.04" width=".92" height=".92"/>
+<rect x="32.04" y="13.04" width=".92" height=".92"/>
+<rect x="32.04" y="12.04" width=".92" height=".92"/>
+<rect x="32.04" y="11.04" width=".92" height=".92"/>
+<rect x="32.04" y="10.04" width=".92" height=".92"/>
+<rect x="32.04" y="9.04" width=".92" height=".92"/>
+<rect x="32.04" y="8.04" width=".92" height=".92"/>
+<rect class="t" x="32.04" y="7.04" width=".92" height=".92"/>
+</g>
+<g style="--i:33">
+<rect x="33.04" y="17.04" width=".92" height=".92"/>
+<rect x="33.04" y="16.04" width=".92" height=".92"/>
+<rect x="33.04" y="15.04" width=".92" height=".92"/>
+<rect x="33.04" y="14.04" width=".92" height=".92"/>
+<rect x="33.04" y="13.04" width=".92" height=".92"/>
+<rect x="33.04" y="12.04" width=".92" height=".92"/>
+<rect x="33.04" y="11.04" width=".92" height=".92"/>
+<rect x="33.04" y="10.04" width=".92" height=".92"/>
+<rect x="33.04" y="9.04" width=".92" height=".92"/>
+<rect x="33.04" y="8.04" width=".92" height=".92"/>
+<rect x="33.04" y="7.04" width=".92" height=".92"/>
+<rect class="t" x="33.04" y="6.04" width=".92" height=".92"/>
+</g>
+<g style="--i:34">
+<rect x="34.04" y="17.04" width=".92" height=".92"/>
+<rect x="34.04" y="16.04" width=".92" height=".92"/>
+<rect x="34.04" y="15.04" width=".92" height=".92"/>
+<rect x="34.04" y="14.04" width=".92" height=".92"/>
+<rect x="34.04" y="13.04" width=".92" height=".92"/>
+<rect x="34.04" y="12.04" width=".92" height=".92"/>
+<rect x="34.04" y="11.04" width=".92" height=".92"/>
+<rect x="34.04" y="10.04" width=".92" height=".92"/>
+<rect x="34.04" y="9.04" width=".92" height=".92"/>
+<rect x="34.04" y="8.04" width=".92" height=".92"/>
+<rect x="34.04" y="7.04" width=".92" height=".92"/>
+<rect class="t" x="34.04" y="6.04" width=".92" height=".92"/>
+</g>
+<g style="--i:35">
+<rect x="35.04" y="17.04" width=".92" height=".92"/>
+<rect x="35.04" y="16.04" width=".92" height=".92"/>
+<rect x="35.04" y="15.04" width=".92" height=".92"/>
+<rect x="35.04" y="14.04" width=".92" height=".92"/>
+<rect x="35.04" y="13.04" width=".92" height=".92"/>
+<rect x="35.04" y="12.04" width=".92" height=".92"/>
+<rect x="35.04" y="11.04" width=".92" height=".92"/>
+<rect x="35.04" y="10.04" width=".92" height=".92"/>
+<rect x="35.04" y="9.04" width=".92" height=".92"/>
+<rect x="35.04" y="8.04" width=".92" height=".92"/>
+<rect x="35.04" y="7.04" width=".92" height=".92"/>
+<rect class="t" x="35.04" y="6.04" width=".92" height=".92"/>
+</g>
+<g style="--i:36">
+<rect x="36.04" y="17.04" width=".92" height=".92"/>
+<rect x="36.04" y="16.04" width=".92" height=".92"/>
+<rect x="36.04" y="15.04" width=".92" height=".92"/>
+<rect x="36.04" y="14.04" width=".92" height=".92"/>
+<rect x="36.04" y="13.04" width=".92" height=".92"/>
+<rect x="36.04" y="12.04" width=".92" height=".92"/>
+<rect x="36.04" y="11.04" width=".92" height=".92"/>
+<rect x="36.04" y="10.04" width=".92" height=".92"/>
+<rect x="36.04" y="9.04" width=".92" height=".92"/>
+<rect x="36.04" y="8.04" width=".92" height=".92"/>
+<rect x="36.04" y="7.04" width=".92" height=".92"/>
+<rect x="36.04" y="6.04" width=".92" height=".92"/>
+<rect class="t" x="36.04" y="5.04" width=".92" height=".92"/>
+</g>
+<g style="--i:37">
+<rect x="37.04" y="17.04" width=".92" height=".92"/>
+<rect x="37.04" y="16.04" width=".92" height=".92"/>
+<rect x="37.04" y="15.04" width=".92" height=".92"/>
+<rect x="37.04" y="14.04" width=".92" height=".92"/>
+<rect x="37.04" y="13.04" width=".92" height=".92"/>
+<rect x="37.04" y="12.04" width=".92" height=".92"/>
+<rect x="37.04" y="11.04" width=".92" height=".92"/>
+<rect x="37.04" y="10.04" width=".92" height=".92"/>
+<rect x="37.04" y="9.04" width=".92" height=".92"/>
+<rect x="37.04" y="8.04" width=".92" height=".92"/>
+<rect x="37.04" y="7.04" width=".92" height=".92"/>
+<rect x="37.04" y="6.04" width=".92" height=".92"/>
+<rect class="t" x="37.04" y="5.04" width=".92" height=".92"/>
+</g>
+<g style="--i:38">
+<rect x="38.04" y="17.04" width=".92" height=".92"/>
+<rect x="38.04" y="16.04" width=".92" height=".92"/>
+<rect x="38.04" y="15.04" width=".92" height=".92"/>
+<rect x="38.04" y="14.04" width=".92" height=".92"/>
+<rect x="38.04" y="13.04" width=".92" height=".92"/>
+<rect x="38.04" y="12.04" width=".92" height=".92"/>
+<rect x="38.04" y="11.04" width=".92" height=".92"/>
+<rect x="38.04" y="10.04" width=".92" height=".92"/>
+<rect x="38.04" y="9.04" width=".92" height=".92"/>
+<rect x="38.04" y="8.04" width=".92" height=".92"/>
+<rect x="38.04" y="7.04" width=".92" height=".92"/>
+<rect x="38.04" y="6.04" width=".92" height=".92"/>
+<rect class="t" x="38.04" y="5.04" width=".92" height=".92"/>
+</g>
+<g style="--i:39">
+<rect x="39.04" y="17.04" width=".92" height=".92"/>
+<rect x="39.04" y="16.04" width=".92" height=".92"/>
+<rect x="39.04" y="15.04" width=".92" height=".92"/>
+<rect x="39.04" y="14.04" width=".92" height=".92"/>
+<rect x="39.04" y="13.04" width=".92" height=".92"/>
+<rect x="39.04" y="12.04" width=".92" height=".92"/>
+<rect x="39.04" y="11.04" width=".92" height=".92"/>
+<rect x="39.04" y="10.04" width=".92" height=".92"/>
+<rect x="39.04" y="9.04" width=".92" height=".92"/>
+<rect x="39.04" y="8.04" width=".92" height=".92"/>
+<rect x="39.04" y="7.04" width=".92" height=".92"/>
+<rect x="39.04" y="6.04" width=".92" height=".92"/>
+<rect x="39.04" y="5.04" width=".92" height=".92"/>
+<rect class="t" x="39.04" y="4.04" width=".92" height=".92"/>
+</g>
+<g style="--i:40">
+<rect x="40.04" y="17.04" width=".92" height=".92"/>
+<rect x="40.04" y="16.04" width=".92" height=".92"/>
+<rect x="40.04" y="15.04" width=".92" height=".92"/>
+<rect x="40.04" y="14.04" width=".92" height=".92"/>
+<rect x="40.04" y="13.04" width=".92" height=".92"/>
+<rect x="40.04" y="12.04" width=".92" height=".92"/>
+<rect x="40.04" y="11.04" width=".92" height=".92"/>
+<rect x="40.04" y="10.04" width=".92" height=".92"/>
+<rect x="40.04" y="9.04" width=".92" height=".92"/>
+<rect x="40.04" y="8.04" width=".92" height=".92"/>
+<rect x="40.04" y="7.04" width=".92" height=".92"/>
+<rect x="40.04" y="6.04" width=".92" height=".92"/>
+<rect x="40.04" y="5.04" width=".92" height=".92"/>
+<rect class="t" x="40.04" y="4.04" width=".92" height=".92"/>
+</g>
+<g style="--i:41">
+<rect x="41.04" y="17.04" width=".92" height=".92"/>
+<rect x="41.04" y="16.04" width=".92" height=".92"/>
+<rect x="41.04" y="15.04" width=".92" height=".92"/>
+<rect x="41.04" y="14.04" width=".92" height=".92"/>
+<rect x="41.04" y="13.04" width=".92" height=".92"/>
+<rect x="41.04" y="12.04" width=".92" height=".92"/>
+<rect x="41.04" y="11.04" width=".92" height=".92"/>
+<rect x="41.04" y="10.04" width=".92" height=".92"/>
+<rect x="41.04" y="9.04" width=".92" height=".92"/>
+<rect x="41.04" y="8.04" width=".92" height=".92"/>
+<rect x="41.04" y="7.04" width=".92" height=".92"/>
+<rect x="41.04" y="6.04" width=".92" height=".92"/>
+<rect x="41.04" y="5.04" width=".92" height=".92"/>
+<rect class="t" x="41.04" y="4.04" width=".92" height=".92"/>
+</g>
+<g style="--i:42">
+<rect x="42.04" y="17.04" width=".92" height=".92"/>
+<rect x="42.04" y="16.04" width=".92" height=".92"/>
+<rect x="42.04" y="15.04" width=".92" height=".92"/>
+<rect x="42.04" y="14.04" width=".92" height=".92"/>
+<rect x="42.04" y="13.04" width=".92" height=".92"/>
+<rect x="42.04" y="12.04" width=".92" height=".92"/>
+<rect x="42.04" y="11.04" width=".92" height=".92"/>
+<rect x="42.04" y="10.04" width=".92" height=".92"/>
+<rect x="42.04" y="9.04" width=".92" height=".92"/>
+<rect x="42.04" y="8.04" width=".92" height=".92"/>
+<rect x="42.04" y="7.04" width=".92" height=".92"/>
+<rect x="42.04" y="6.04" width=".92" height=".92"/>
+<rect x="42.04" y="5.04" width=".92" height=".92"/>
+<rect x="42.04" y="4.04" width=".92" height=".92"/>
+<rect class="t" x="42.04" y="3.04" width=".92" height=".92"/>
+</g>
+<g style="--i:43">
+<rect x="43.04" y="17.04" width=".92" height=".92"/>
+<rect x="43.04" y="16.04" width=".92" height=".92"/>
+<rect x="43.04" y="15.04" width=".92" height=".92"/>
+<rect x="43.04" y="14.04" width=".92" height=".92"/>
+<rect x="43.04" y="13.04" width=".92" height=".92"/>
+<rect x="43.04" y="12.04" width=".92" height=".92"/>
+<rect x="43.04" y="11.04" width=".92" height=".92"/>
+<rect x="43.04" y="10.04" width=".92" height=".92"/>
+<rect x="43.04" y="9.04" width=".92" height=".92"/>
+<rect x="43.04" y="8.04" width=".92" height=".92"/>
+<rect x="43.04" y="7.04" width=".92" height=".92"/>
+<rect x="43.04" y="6.04" width=".92" height=".92"/>
+<rect x="43.04" y="5.04" width=".92" height=".92"/>
+<rect x="43.04" y="4.04" width=".92" height=".92"/>
+<rect class="t" x="43.04" y="3.04" width=".92" height=".92"/>
+</g>
+<g style="--i:44">
+<rect x="44.04" y="17.04" width=".92" height=".92"/>
+<rect x="44.04" y="16.04" width=".92" height=".92"/>
+<rect x="44.04" y="15.04" width=".92" height=".92"/>
+<rect x="44.04" y="14.04" width=".92" height=".92"/>
+<rect x="44.04" y="13.04" width=".92" height=".92"/>
+<rect x="44.04" y="12.04" width=".92" height=".92"/>
+<rect x="44.04" y="11.04" width=".92" height=".92"/>
+<rect x="44.04" y="10.04" width=".92" height=".92"/>
+<rect x="44.04" y="9.04" width=".92" height=".92"/>
+<rect x="44.04" y="8.04" width=".92" height=".92"/>
+<rect x="44.04" y="7.04" width=".92" height=".92"/>
+<rect x="44.04" y="6.04" width=".92" height=".92"/>
+<rect x="44.04" y="5.04" width=".92" height=".92"/>
+<rect x="44.04" y="4.04" width=".92" height=".92"/>
+<rect class="t" x="44.04" y="3.04" width=".92" height=".92"/>
+</g>
+<g style="--i:45">
+<rect x="45.04" y="17.04" width=".92" height=".92"/>
+<rect x="45.04" y="16.04" width=".92" height=".92"/>
+<rect x="45.04" y="15.04" width=".92" height=".92"/>
+<rect x="45.04" y="14.04" width=".92" height=".92"/>
+<rect x="45.04" y="13.04" width=".92" height=".92"/>
+<rect x="45.04" y="12.04" width=".92" height=".92"/>
+<rect x="45.04" y="11.04" width=".92" height=".92"/>
+<rect x="45.04" y="10.04" width=".92" height=".92"/>
+<rect x="45.04" y="9.04" width=".92" height=".92"/>
+<rect x="45.04" y="8.04" width=".92" height=".92"/>
+<rect x="45.04" y="7.04" width=".92" height=".92"/>
+<rect x="45.04" y="6.04" width=".92" height=".92"/>
+<rect x="45.04" y="5.04" width=".92" height=".92"/>
+<rect x="45.04" y="4.04" width=".92" height=".92"/>
+<rect x="45.04" y="3.04" width=".92" height=".92"/>
+<rect class="t" x="45.04" y="2.04" width=".92" height=".92"/>
+</g>
+<g style="--i:46">
+<rect x="46.04" y="17.04" width=".92" height=".92"/>
+<rect x="46.04" y="16.04" width=".92" height=".92"/>
+<rect x="46.04" y="15.04" width=".92" height=".92"/>
+<rect x="46.04" y="14.04" width=".92" height=".92"/>
+<rect x="46.04" y="13.04" width=".92" height=".92"/>
+<rect x="46.04" y="12.04" width=".92" height=".92"/>
+<rect x="46.04" y="11.04" width=".92" height=".92"/>
+<rect x="46.04" y="10.04" width=".92" height=".92"/>
+<rect x="46.04" y="9.04" width=".92" height=".92"/>
+<rect x="46.04" y="8.04" width=".92" height=".92"/>
+<rect x="46.04" y="7.04" width=".92" height=".92"/>
+<rect x="46.04" y="6.04" width=".92" height=".92"/>
+<rect x="46.04" y="5.04" width=".92" height=".92"/>
+<rect x="46.04" y="4.04" width=".92" height=".92"/>
+<rect x="46.04" y="3.04" width=".92" height=".92"/>
+<rect class="t" x="46.04" y="2.04" width=".92" height=".92"/>
+</g>
+<g style="--i:47">
+<rect x="47.04" y="17.04" width=".92" height=".92"/>
+<rect x="47.04" y="16.04" width=".92" height=".92"/>
+<rect x="47.04" y="15.04" width=".92" height=".92"/>
+<rect x="47.04" y="14.04" width=".92" height=".92"/>
+<rect x="47.04" y="13.04" width=".92" height=".92"/>
+<rect x="47.04" y="12.04" width=".92" height=".92"/>
+<rect x="47.04" y="11.04" width=".92" height=".92"/>
+<rect x="47.04" y="10.04" width=".92" height=".92"/>
+<rect x="47.04" y="9.04" width=".92" height=".92"/>
+<rect x="47.04" y="8.04" width=".92" height=".92"/>
+<rect x="47.04" y="7.04" width=".92" height=".92"/>
+<rect x="47.04" y="6.04" width=".92" height=".92"/>
+<rect x="47.04" y="5.04" width=".92" height=".92"/>
+<rect x="47.04" y="4.04" width=".92" height=".92"/>
+<rect x="47.04" y="3.04" width=".92" height=".92"/>
+<rect class="t" x="47.04" y="2.04" width=".92" height=".92"/>
+</g>
+</g>
+<line class="cv-raster__line" x1="0" y1="16.800" x2="48" y2="0.960"/>
+</svg>

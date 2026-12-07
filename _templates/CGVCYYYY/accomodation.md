@@ -1,7 +1,7 @@
 ---
-layout: default
+layout: conference
 year: CGVCYYYY
-title: Accomodation
+title: Accommodation
 ---
 
-Accomodation details are not yet available.
+Recommended hotels and any rates arranged for delegates will be listed here.

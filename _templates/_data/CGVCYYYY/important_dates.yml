@@ -14,6 +14,7 @@
   date: "TODO"
   description: ""
 
-- title: "Conference Day"
+- title: "Conference"
   date: "TODO"
   description: ""
+  highlight: true

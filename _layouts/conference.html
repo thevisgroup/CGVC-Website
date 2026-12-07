@@ -1,0 +1,49 @@
+---
+---
+{%- comment -%}
+Layout for current and future CGVC years (CGVC2027 onwards) and the
+series pages (home, About, Past conferences).
+Archived years keep using _layouts/default.html and assets/css/main.css,
+so changes here never alter their pages.
+
+Front matter used:
+year:  CGVCYYYY  (defaults to site.current_year)
+title: page title shown in the page heading
+hero:  true      shows the conference banner instead of a page heading
+intro: optional one-line summary shown under the page heading
+{%- endcomment -%}
+{%- assign cv_year = page.year | default: site.current_year -%}
+<!DOCTYPE html>
+<html lang="en-GB">
+{% include conference/head.html year=cv_year %}
+<body class="cv{% if page.hero %} cv--home{% endif %}">
+  <a class="cv-skip" href="#main">Skip to content</a>
+  {% include conference/nav.html year=cv_year %}
+
+  <main id="main">
+    {% if page.hero %}
+    {% include conference/hero.html year=cv_year %}
+    {{ content }}
+    {% else %}
+    <div class="cv-wrap cv-page">
+      <header class="cv-page__head">
+        {% include conference/breadcrumb.html year=cv_year %}
+        <h1 class="cv-page__title">{{ page.title }}</h1>
+        {% if page.intro %}<p class="cv-page__intro">{{ page.intro }}</p>{% endif %}
+      </header>
+      <div class="cv-page__body">
+        <article class="cv-prose">
+          {{ content }}
+        </article>
+        <aside class="cv-side" aria-label="Pages for {{ cv_year | replace: 'CGVC', 'CGVC ' }}">
+          {% include conference/sidenav.html year=cv_year %}
+        </aside>
+      </div>
+    </div>
+    {% endif %}
+  </main>
+
+  {% include conference/footer.html year=cv_year %}
+  <script src="{{ '/assets/js/conference.js' | prepend: site.baseurl }}" defer></script>
+</body>
+</html>

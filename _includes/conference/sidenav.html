@@ -1,0 +1,35 @@
+{%- assign nav = site.data.navigation -%}
+{%- assign groups = "authors,attendees,sponsors" | split: "," -%}
+{%- assign info = site.data[include.year].general_information -%}
+<div class="cv-side__inner">
+  {% for key in groups %}
+  {% case key %}
+  {% when "authors" %}{% assign group_label = "For authors" %}
+  {% when "attendees" %}{% assign group_label = "For attendees" %}
+  {% when "sponsors" %}{% assign group_label = "For sponsors" %}
+  {% endcase %}
+  <div class="cv-side__group">
+  <h2 class="cv-side__heading">{{ group_label }}</h2>
+  <ul class="cv-side__list">
+    {% for item in nav[key] %}
+    {% unless item.divider %}
+    {% capture item_path %}/{{ include.year }}/{{ item.path }}.html{% endcapture %}
+    {% assign nav_page = site.pages | where: "url", item_path | first %}
+    {% unless item.optional and nav_page == nil %}
+    <li><a href="/{{ include.year }}/{{ item.path }}"{% if page.url == item_path %} aria-current="page"{% endif %}>{{ item.label }}</a></li>
+    {% endunless %}
+    {% endunless %}
+    {% endfor %}
+  </ul>
+  </div>
+  {% endfor %}
+  <div class="cv-side__group">
+  <h2 class="cv-side__heading">About</h2>
+  <ul class="cv-side__list">
+    <li><a href="/about"{% if page.url == "/about/" %} aria-current="page"{% endif %}>About CGVC</a></li>
+    {% capture committee_path %}/{{ include.year }}/committee.html{% endcapture %}
+    <li><a href="/{{ include.year }}/committee"{% if page.url == committee_path %} aria-current="page"{% endif %}>Committee</a></li>
+    <li><a href="/past"{% if page.url == "/past/" %} aria-current="page"{% endif %}>Past conferences</a></li>
+  </ul>
+</div>
+</div>

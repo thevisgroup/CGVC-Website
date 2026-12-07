@@ -1,0 +1,17 @@
+{%- comment -%}
+  List of people. Pass `people` (an array of {name, role, affiliation, url}).
+  Optional: show_role=false hides the role line.
+{%- endcomment -%}
+{% if include.people and include.people.size > 0 %}
+<ul class="cv-people">
+  {% for person in include.people %}
+  <li>
+    <span class="cv-people__name">{% if person.url %}<a href="{{ person.url }}">{{ person.name }}</a>{% else %}{{ person.name }}{% endif %}</span>
+    {% if include.show_role != false and person.role %}<span class="cv-people__role">{{ person.role }}</span>{% endif %}
+    {% if person.affiliation %}<span class="cv-people__aff">{{ person.affiliation }}</span>{% endif %}
+  </li>
+  {% endfor %}
+</ul>
+{% else %}
+<p>{{ include.empty | default: "To be announced." }}</p>
+{% endif %}

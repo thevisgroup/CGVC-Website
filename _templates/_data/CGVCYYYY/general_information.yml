@@ -1,8 +1,15 @@
 conference_number: "TODO"
 host_name: "TODO"
+host_city: "TODO"
+dates_text: "TODO, e.g. 9–10 September YYYY"
+dates_long: "TODO, e.g. Thursday 9 and Friday 10 September YYYY"
 homepage_announcement: "will take place at TODO."
 host_intro: "CGVC YYYY will be hosted by <br> <b>TODO</b>."
-logo: "TODO.png"
+# Optional: logo file in assets/img/CGVCYYYY/ shown on the homepage.
+logo: ""
+# Optional: venue photo in assets/img/CGVCYYYY/ shown on the Venue page.
+venue_image: ""
+contact_email: "chairs-cgvcYYYY@eg.org"
 
 submission_started: false
 submission_closed: false
@@ -10,6 +17,7 @@ submission_link: "#"
 submission_link_text: "Submission details coming soon"
 proceedings: ""
 registration_started: false
+registration_link: ""
 
 committee:
   conference_chair:

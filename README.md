@@ -81,6 +81,19 @@ bundle exec jekyll serve
 
 Then open <http://localhost:4000>.
 
+## Site design (CGVC2027 onwards)
+
+From CGVC2027, year pages, the homepage, `/about` and `/past` use `layout: conference`:
+
+- Layout: `_layouts/conference.html`
+- Snippets: `_includes/conference/` (navigation, banner, dates timeline, people lists, footer)
+- Styles: `_sass/_conference.scss`, compiled through `assets/css/conference.scss`
+- Script: `assets/js/conference.js` (menu only)
+
+Archived years (CGVC2026 and earlier) still use `layout: default` with `main.css`, so editing the files above never changes them. New years created with the generator get the new layout from `_templates/`.
+
+New fields in `general_information.yml`: `host_city`, `dates_text`, `dates_long`, `contact_email`, `venue_image` and `registration_link`. In `important_dates.yml`, `highlight: true` marks the conference itself.
+
 ## Navigation and templates
 
 - Navigation links are in `_data/navigation.yml`.

@@ -1,0 +1,12 @@
+{%- assign info = site.data[include.year].general_information -%}
+<p class="cv-actions">
+{% if info.submission_started == true %}
+  {% if info.submission_closed == true %}
+  <span class="cv-btn is-disabled" aria-disabled="true">Submission closed</span>
+  {% else %}
+  <a class="cv-btn" href="{{ info.submission_link }}">Submit a paper</a>
+  {% endif %}
+{% else %}
+  <span class="cv-btn is-disabled" aria-disabled="true">{{ info.submission_link_text }}</span>
+{% endif %}
+</p>
