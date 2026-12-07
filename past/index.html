@@ -1,41 +1,30 @@
 ---
-title: Past CGVC Conferences
-hide_element: past_event
-layout: default
+title: Past CGVC conferences
+layout: conference
+intro: "CGVC has been a Eurographics-supported event since 1983, when the first meeting took place at the University of York."
 ---
 
-<p>
-	CGVC has been a Eurographics supported event since 1983, when the first instance took place 28-29 March 1983 at
-	University of York.
-</p>
-
-<p>Below we list the previous CGVC Conferences.</p>
-
-{% for event in site.data.pastyears %}
-<dl class="row mb-3">
-	<dt class="tar col-3">
-		<h4>{{ event.year }}</h4>
-		{% if event.proceedings %}
-		<a href="{{ event.proceedings }}">Proceedings</a><br>
-		{% endif %}
-		{% if event.website %}
-		<a href="{{ event.website }}">Website</a>
-		{% endif %}
-	</dt>
-	<dd class="col-9">
-		<span class="cgvc-event-meta title">{{ event.title }}</span><br>
-		{% if event.pdf %}
-		<a href="./documents/{{ event.pdf }}">{{ event.pdf_intro }}</a><br>
-		{% endif %}
-		{% if event.location %}
-		<span class="cgvc-event-meta location">Held in {{ event.location }}</span><br>
-		{% endif %}
-		{% if event.date %}
-		<span class="cgvc-event-meta date">On {{ event.date}} {{ event.year }}</span><br>
-		{% endif %}
-		{% if event.date_in %}
-		<span class="cgvc-event-meta date">In {{ event.date_in}} {{ event.year }}</span><br>
-		{% endif %}
-	</dd>
-</dl>
-{% endfor %}
+<ul class="cv-past">
+  {% for event in site.data.pastyears %}
+  {%- capture year_str %}{{ event.year }}{% endcapture -%}
+  <li>
+    <span class="cv-past__year">{{ event.year }}</span>
+    <div>
+      <span class="cv-past__title">{{ event.title }}</span>
+      <span class="cv-past__meta">
+        {% if event.location %}{{ event.location }}{% endif %}{% if event.location and event.date %}, {% endif %}
+        {% if event.date %}{{ event.date }}{% unless event.date contains year_str %} {{ event.year }}{% endunless %}{% elsif event.date_in %}{{ event.date_in }} {{ event.year }}{% endif %}
+      </span>
+      {% if event.website or event.pdf %}
+      <span class="cv-past__links">
+        {% if event.website %}<a href="{{ event.website }}">Website</a>{% endif %}
+        {% if event.proceedings and event.proceedings != "" and event.proceedings != "??" %}<a href="{{ event.proceedings }}">Proceedings</a>{% endif %}
+        {% if event.pdf %}<a href="/past/documents/{{ event.pdf }}">{{ event.pdf_intro }}</a>{% endif %}
+      </span>
+      {% elsif event.proceedings and event.proceedings != "" and event.proceedings != "??" %}
+      <span class="cv-past__links"><a href="{{ event.proceedings }}">Proceedings</a></span>
+      {% endif %}
+    </div>
+  </li>
+  {% endfor %}
+</ul>
