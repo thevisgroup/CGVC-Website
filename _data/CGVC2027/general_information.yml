@@ -1,0 +1,42 @@
+# Used by the CGVC2027 pages, the site homepage and the shared includes.
+conference_number: "45th"
+host_name: "University of East Anglia"
+host_city: "Norwich"
+host_country: "United Kingdom"
+dates_text: "9–10 September 2027"
+dates_long: "Thursday 9 and Friday 10 September 2027"
+homepage_announcement: "will take place on 9–10 September 2027 at the University of East Anglia in Norwich."
+host_intro: "CGVC 2027 will be hosted by <br> <b>University of East Anglia, Norwich, UK</b>."
+# Add a logo file to assets/img/CGVC2027/ and set its name here to show it on the homepage.
+logo: "uea-logo.svg"
+# Optional photo of the venue in assets/img/CGVC2027/ (shown on the Venue page when set).
+venue_image: ""
+# TODO: confirm this address has been set up with Eurographics before launch.
+contact_email: "chairs-cgvc2027@eg.org"
+
+submission_started: false
+submission_closed: false
+submission_link: "#"
+submission_link_text: "Submission opens soon"
+proceedings: ""
+registration_started: false
+registration_link: ""
+
+committee:
+  conference_chair:
+    - name: Cheng Wang
+      role: Conference Chair
+      affiliation: University of East Anglia
+      url: https://research-portal.uea.ac.uk/en/persons/cheng-wang/
+      email: cheng.c.wang@uea.ac.uk
+  programme_chair:
+    - name: Mai Elshehaly
+      role: Programme Chair
+      affiliation: City St George's, University of London
+      url: https://www.citystgeorges.ac.uk/about/people/academics/mai-elshehaly
+      email:
+    - name: Kristian Spoerer
+      role: Programme Chair
+      affiliation: University of Nottingham
+      url: https://people.cs.nott.ac.uk/pszks/
+      email:

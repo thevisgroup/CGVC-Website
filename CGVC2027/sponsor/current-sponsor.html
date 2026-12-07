@@ -1,0 +1,18 @@
+---
+layout: conference
+year: CGVC2027
+title: Sponsors
+---
+
+<p>We thank the organisations supporting {{ page.year | replace: "CGVC","CGVC " }}.</p>
+
+{% for sponsor in site.data[page.year].sponsors %}
+<div class="cv-sponsor">
+  <a href="{{ sponsor.url }}"><img src="{{ site.baseurl }}/assets/img/{{ sponsor.logo }}" alt="{{ sponsor.name }}"></a>
+  <p><b><a href="{{ sponsor.url }}">{{ sponsor.name }}</a></b><br>{{ sponsor.intro }}</p>
+</div>
+{% else %}
+<p>Sponsor details are not yet available.</p>
+{% endfor %}
+
+<p>Interested in supporting the conference? See the <a href="call-for-sponsors">call for sponsors</a>.</p>

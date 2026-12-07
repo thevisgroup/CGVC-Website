@@ -1,0 +1,16 @@
+---
+layout: conference
+year: CGVC2027
+title: Registration
+---
+
+{% assign info = site.data[page.year].general_information %}
+{% if info.registration_started == true %}
+<p>Registration for {{ page.year | replace: "CGVC","CGVC " }} is open.</p>
+{% if info.registration_link and info.registration_link != "" %}
+<p class="cv-actions"><a class="cv-btn" href="{{ info.registration_link }}">Register now</a></p>
+{% endif %}
+{% else %}
+<p>Registration will open later in the year. Fees, what they include and the registration link will be published here.</p>
+<p>At least one author of each accepted paper must register to present it.</p>
+{% endif %}

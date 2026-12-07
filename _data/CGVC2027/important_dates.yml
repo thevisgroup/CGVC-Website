@@ -1,0 +1,22 @@
+# title and date are used by the date lists on the CGVC2027 pages.
+# Add `extend: "new date"` to show an extended deadline.
+- title: "Paper submission deadline"
+  date: "15 June 2027"
+  description: ""
+
+- title: "Notification of acceptance"
+  date: "To be announced"
+  description: ""
+
+- title: "Camera-ready deadline"
+  date: "To be announced"
+  description: ""
+
+- title: "Registration deadline"
+  date: "To be announced"
+  description: ""
+
+- title: "Conference"
+  date: "Thu 9 – Fri 10 September 2027"
+  description: "University of East Anglia, Norwich"
+  highlight: true

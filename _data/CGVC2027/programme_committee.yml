@@ -1,0 +1,15 @@
+- name: Mai Elshehaly
+  affiliation: City St George's, University of London
+  url: https://www.citystgeorges.ac.uk/about/people/academics/mai-elshehaly
+  role: Programme Chair
+
+- name: Kristian Spoerer
+  affiliation: University of Nottingham
+  url: https://people.cs.nott.ac.uk/pszks/
+  role: Programme Chair
+
+# Add further programme committee members below, e.g.
+# - name: Jane Smith
+#   affiliation: University of Somewhere
+#   url:
+#   role:
