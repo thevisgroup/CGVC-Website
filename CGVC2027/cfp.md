@@ -55,6 +55,10 @@ We welcome submissions on topics including, but not limited to:
 
 Submissions may be single- or double-blind: authors choose whether to anonymise their paper. Reviewers' identities are not revealed. Accepted papers are published in the Eurographics Digital Library. Talk lengths are given in the [presenter guidelines](presenter).
 
+## Journal special issue
+
+The authors of accepted full papers will be invited to submit an extended version of their work to a CGVC special issue of Elsevier's [*Computers & Graphics*](https://www.sciencedirect.com/journal/computers-and-graphics) journal.
+
 ## Dates
 
 {% include conference/dates.html year=page.year %}
