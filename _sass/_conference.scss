@@ -1228,3 +1228,53 @@ body.cv {
   font-family: var(--cv-sans);
   font-weight: 600;
 }
+
+// Photo gallery (e.g. venue page): two columns, stacked on small screens.
+.cv-gallery {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1.5rem;
+  margin: 1.5rem 0 2.25rem;
+}
+
+.cv-gallery__item {
+  margin: 0;
+}
+
+.cv-gallery__item img {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+  border-bottom: 4px solid #b6da26;
+}
+
+.cv-gallery__item figcaption {
+  margin-top: 0.6rem;
+  font-size: 0.92rem;
+  line-height: 1.45;
+  color: var(--cv-slate);
+}
+
+.cv-gallery__item figcaption strong {
+  display: block;
+  color: var(--cv-ink);
+}
+
+.cv-photo-credits {
+  margin-top: 3rem;
+  font-size: 0.72rem;
+  line-height: 1.4;
+  color: var(--cv-slate);
+}
+
+.cv .cv-photo-credits a {
+  color: inherit;
+}
+
+@media (max-width: 40rem) {
+  .cv-gallery {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
